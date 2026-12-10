@@ -108,4 +108,12 @@ Die übrigen Parameter stehen am Anfang des Steuerskripts:
 
 ## Lizenz
 
-[MIT](LICENSE)
+Copyright © 2025-2026 Tobias ([@RaptorSDS](https://github.com/RaptorSDS)).
+
+Dieses Projekt steht unter der **[PolyForm Noncommercial License 1.0.0](LICENSE)**:
+
+- ✅ privat nutzen, ändern, weitergeben, für Hobby, Bildung, Forschung und gemeinnützige Zwecke
+- ✅ Bedingung: der Hinweis auf den Ersteller (`Required Notice` in [LICENSE](LICENSE)) muss bei jeder Weitergabe erhalten bleiben
+- ❌ keine kommerzielle Nutzung (z. B. Verkauf, Beilage zu verkaufter Hardware, Einbau in kommerzielle Produkte)
+
+Für eine kommerzielle Nutzung bitte vorher den Ersteller fragen.

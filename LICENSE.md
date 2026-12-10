@@ -1,11 +1,4 @@
-Required Notice: Copyright (c) 2025-2026 Tobias (GitHub: RaptorSDS) - https://github.com/RaptorSDS/Zendure-api-direct-at-shelly
-
-Ersteller / Author: Tobias (RaptorSDS).
-DE: Nutzung, Weitergabe und Änderung sind nur für nicht-kommerzielle Zwecke erlaubt und nur mit
-Nennung des Erstellers (diese "Required Notice" muss erhalten bleiben). Verbindlich ist der
-englische Lizenztext unten.
-EN: Use, sharing and modification are allowed for noncommercial purposes only and only with
-credit to the author (this "Required Notice" must be kept). The license text below is binding.
+Required Notice: Copyright (c) 2025-2026 Tobias Baumann (https://github.com/RaptorSDS/Zendure-api-direct-at-shelly)
 
 # PolyForm Noncommercial License 1.0.0
 
